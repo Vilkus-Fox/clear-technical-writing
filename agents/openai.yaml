@@ -1,0 +1,14 @@
+interface:
+  display_name: Понятные технические документы
+  short_description: Задачи, ТЗ, инструкции и отчёты простым языком
+  default_prompt: Используй $clear-technical-writing, чтобы проверить ТЗ на ясность
+    и точность.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
